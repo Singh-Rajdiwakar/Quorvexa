@@ -42,6 +42,7 @@ pnpm-debug.log*
 !**/.env.example
 !.env.sample
 !**/.env.sample
+.env.example
 
 # Local uploads / user-generated files
 uploads/
@@ -66,3 +67,8 @@ Thumbs.db
 Desktop.ini
 *.swp
 *.swo
+
+
+
+package-lock.json
+package.json
