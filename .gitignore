@@ -1,0 +1,68 @@
+# ------------------------------
+# Node / Monorepo
+# ------------------------------
+node_modules/
+**/node_modules/
+
+# Build outputs
+dist/
+build/
+coverage/
+**/dist/
+**/build/
+*.tsbuildinfo
+
+# Vite / caches
+.vite/
+**/.vite/
+.cache/
+.parcel-cache/
+
+# Runtime temp files
+tmp/
+temp/
+*.pid
+*.pid.lock
+*.seed
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment files (keep example templates only)
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+!.env.sample
+!**/.env.sample
+
+# Local uploads / user-generated files
+uploads/
+server/uploads/
+
+# Databases
+*.sqlite
+*.sqlite3
+*.db
+
+# Testing artifacts
+playwright-report/
+test-results/
+cypress/screenshots/
+cypress/videos/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
