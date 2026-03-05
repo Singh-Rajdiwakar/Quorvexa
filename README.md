@@ -33,6 +33,9 @@
 - Rotate Atlas DB password if it was shared publicly.
 - Keep `JWT_ACCESS_SECRET` and `JWT_REFRESH_SECRET` long/random.
 
-## Docs
-- UI/UX Spec: `docs/ui-ux-spec.md`
-- System Blueprint: `docs/system-blueprint.md`
+
+
+---
+Copyright (c) 2026 Singh Rajdiwakar
+
+This project cannot be copied, redistributed or used commercially without permission.

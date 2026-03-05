@@ -70,5 +70,10 @@ Desktop.ini
 
 
 
-package-lock.json
-package.json
+
+.env
+.env.local
+.env.*
+node_modules
+.env
+.env.local

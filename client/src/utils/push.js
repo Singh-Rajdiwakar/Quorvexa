@@ -11,8 +11,23 @@ function urlBase64ToUint8Array(base64String) {
 
 export async function registerServiceWorker() {
   if (!('serviceWorker' in navigator)) return null;
+  // Avoid stale UI cache during local development.
+  if (import.meta.env.DEV) return null;
+  if (import.meta.env.VITE_ENABLE_PWA !== 'true') return null;
   const registration = await navigator.serviceWorker.register('/sw.js');
   return registration;
+}
+
+export async function clearServiceWorkerCache() {
+  if (typeof window === 'undefined') return;
+  if ('serviceWorker' in navigator) {
+    const registrations = await navigator.serviceWorker.getRegistrations();
+    await Promise.all(registrations.map((registration) => registration.unregister()));
+  }
+  if ('caches' in window) {
+    const keys = await caches.keys();
+    await Promise.all(keys.map((key) => caches.delete(key)));
+  }
 }
 
 export async function subscribeToPush(publicKey) {
